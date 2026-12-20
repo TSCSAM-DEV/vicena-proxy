@@ -1,0 +1,29 @@
+{
+  "name": "vicena-bridge",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Local high-performance OpenAI and Anthropic compatible API bridge for Vicena",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "src/server.js",
+  "bin": {
+    "vicena-bridge": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "vicena",
+    "proxy",
+    "openai",
+    "anthropic",
+    "mcp",
+    "bridge"
+  ]
+}
